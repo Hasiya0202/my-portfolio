@@ -1,0 +1,16 @@
+footer {
+    border-top: 1px solid #222;
+    background-color: #050505;
+}
+
+.social-link {
+    color: #888;
+    font-size: 1.2rem;
+    transition: all 0.3s;
+}
+
+.social-link:hover {
+    color: var(--primary);
+    transform: translateY(-3px);
+    text-shadow: 0 0 10px var(--primary);
+}

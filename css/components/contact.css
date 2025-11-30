@@ -1,0 +1,18 @@
+.contact-input {
+    background-color: #111;
+    border: 1px solid #333;
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+.contact-input:focus {
+    border-color: var(--primary);
+    outline: none;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.1);
+    background-color: #000;
+}
+
+/* Placeholder color */
+.contact-input::placeholder {
+    color: #555;
+}

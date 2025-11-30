@@ -1,0 +1,29 @@
+/* Profile Image Container */
+.profile-wrapper img {
+    filter: grayscale(100%);
+    transition: all 0.3s ease-in-out;
+}
+
+/* Hover කරනකොට පාට වැටෙන්න */
+.profile-wrapper:hover img {
+    filter: grayscale(0%);
+    transform: scale(1.02);
+}
+
+/* Timeline Left Border */
+.education-timeline {
+    border-left: 2px solid #333;
+    padding-left: 20px;
+    margin-left: 10px;
+}
+
+.timeline-dot {
+    width: 12px;
+    height: 12px;
+    background-color: var(--primary);
+    border-radius: 50%;
+    position: absolute;
+    left: -6px;
+    margin-top: 6px;
+    box-shadow: 0 0 10px var(--primary);
+}

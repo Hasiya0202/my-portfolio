@@ -1,0 +1,20 @@
+[
+    {
+        "title": "Portfolio Website",
+        "desc": "My personal portfolio site built with HTML, Tailwind CSS and JS.",
+        "tech": ["HTML", "CSS", "JS"],
+        "link": "#"
+    },
+    {
+        "title": "University Project",
+        "desc": "A management system built for the university module.",
+        "tech": ["Java", "MySQL"],
+        "link": "#"
+    },
+    {
+        "title": "AI Model",
+        "desc": "A machine learning model for data prediction.",
+        "tech": ["Python", "TensorFlow"],
+        "link": "#"
+    }
+]

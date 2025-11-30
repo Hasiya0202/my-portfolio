@@ -1,0 +1,27 @@
+[
+    {
+        "name": "GPA Calculator",
+        "desc": "Custom GPA calculator for UoK students.",
+        "icon": "fa-solid fa-calculator",
+        "link": "tools/gpa-calculator/index.html"  
+    },
+    {
+        "name": "Image Resizer",
+        "desc": "Simple tool to compress images for web.",
+        "icon": "fa-solid fa-image",
+        "link": "#"
+    },
+    
+    {
+        "name": "Image Resizer",
+        "desc": "Simple tool to compress images for web.",
+        "icon": "fa-solid fa-image",
+        "link": "#"
+    },
+    {
+        "name": "Sinhala Typer",
+        "desc": "Real-time Singlish to Sinhala converter.",
+        "icon": "fa-solid fa-keyboard",
+        "link": "#"
+    }
+]

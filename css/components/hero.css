@@ -1,0 +1,13 @@
+.typewriter-text {
+    overflow: hidden; white-space: nowrap; margin: 0; width: 0;
+    color: var(--primary); border-right: 2px solid var(--primary);
+    animation: typing 3s steps(30, end) forwards, blink-cursor 0.75s step-end infinite;
+    animation-delay: 0.5s; 
+}
+.dots-animate::after {
+    content: ''; animation: dot-sequence 2s infinite steps(4, end);
+    display: inline-block; width: 1.5ch; text-align: left; color: var(--primary);
+}
+@keyframes typing { from { width: 0 } to { width: 100%; border-color: transparent; } }
+@keyframes dot-sequence { 0%, 20% { content: ''; } 40% { content: '.'; } 60% { content: '..'; } 80%, 100% { content: '...'; } }
+@keyframes blink-cursor { 50% { border-color: transparent } }
